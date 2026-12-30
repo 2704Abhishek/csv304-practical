@@ -1,0 +1,15 @@
+name: Push to Main Check
+on:
+  push:
+    branches:
+      - main
+jobs:
+  repo-info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Print repository and commit
+        run: |
+          echo "Repository: $GITHUB_REPOSITORY"
+          echo "Commit SHA: $GITHUB_SHA
