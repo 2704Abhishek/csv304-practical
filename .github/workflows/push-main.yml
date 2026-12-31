@@ -12,4 +12,4 @@ jobs:
       - name: Print repository and commit
         run: |
           echo "Repository: $GITHUB_REPOSITORY"
-          echo "Commit SHA: $GITHUB_SHA
+          echo "Commit SHA: $GITHUB_SHA"
